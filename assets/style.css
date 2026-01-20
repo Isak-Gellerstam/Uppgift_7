@@ -1,0 +1,28 @@
+:root{
+    --clr-bg-parent:hsl(222 45% 10%);
+    --clr-bg-child-1:hsl(232 88% 3%);
+    --clr-bg-child-2:hsl(225 67% 8%);
+    --clr-bg-child-3:hsl(222, 47%, 55%);
+
+    color: antiquewhite;
+    background-color: var(--clr-bg-child-1);
+}
+
+
+.Parent{
+    background-color: var(--clr-bg-parent);
+    padding: 1rem;
+    width: 500px; 
+}
+.child-1{   
+    background-color: var(--clr-bg-child-1);
+    padding: 1rem;
+}
+.child-2{
+    background-color: var(--clr-bg-child-2);
+    padding: 1rem;
+}
+.child-3{
+    background-color: var(--clr-bg-child-3);
+    padding: 1rem;
+}
